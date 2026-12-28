@@ -1,0 +1,17 @@
+{
+  "name": "content-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Agente de contenido con aprobación humana que usa OmniRoute para acceder a los modelos",
+  "scripts": {
+    "start": "node server.mjs",
+    "demo": "node server.mjs --demo"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "zod": "^4.0.0"
+  }
+}
